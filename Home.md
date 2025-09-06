@@ -25,5 +25,5 @@ En resumen, CABA Pro se puede definir como el centro de comunicación y administ
 # Autores
 - Isabella Idárraga
 - Juan José Rodríguez
-- Diego Alejandro Gonzalez
+- Diego Andres Gonzalez
 
