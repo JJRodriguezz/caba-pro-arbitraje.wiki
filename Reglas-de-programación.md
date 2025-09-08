@@ -229,15 +229,26 @@ fix
 ### 8.2 Agrupación Lógica de Cambios
 Agrupar archivos relacionados en commits que representen una funcionalidad completa.
 
-**Regla**: Un commit por funcionalidad completa, no por archivo
+**Regla**: Un commit por funcionalidad completa o por grupos de tipos de archivos, no por cada archivo individual (solo archivos individuales en caso de solo hacer un cambio a un solo archivo de una carpeta)
 ```bash
 # ✔ Correcto - Funcionalidad completa
 git add models/ services/ controllers/
 git commit -m "feat: implementar gestión completa de árbitros"
 
+git add templates
+git commit -m "Style: agregar vistas de arbitros y login"
+
+git add controllers
+git commit -m "feat: agregar controller de arbitro y admin"
+
+git add arbitro.java
+git commit -m "fix: arreglar problema del get del nombre del arbitro"
+
 # ✘ Incorrecto - Commits fragmentados
 git commit -m "add ArbitroService.java"
 git commit -m "add ArbitroController.java"
+git commit -m "add arbitro-dashboard.html"
+git commit -m "add admin-dashboard.html"
 ```
 
 ---
