@@ -231,7 +231,7 @@ Agrupar archivos relacionados en commits que representen una funcionalidad compl
 
 **Regla**: Un commit por funcionalidad completa o por grupos de tipos de archivos, no por cada archivo individual (solo archivos individuales en caso de solo hacer un cambio a un solo archivo de una carpeta)
 ```bash
-# ✔ Correcto - Funcionalidad completa
+# ✔ Correcto - Funcionalidad completa o grupo
 git add models/ services/ controllers/
 git commit -m "feat: implementar gestión completa de árbitros"
 
