@@ -227,7 +227,7 @@ fix
 ```
 
 ### 8.2 Agrupación Lógica de Cambios
-Agrupar archivos relacionados en commits que representen una funcionalidad completa.
+Agrupar archivos relacionados en commits que representen una funcionalidad completa o grupos de archivos del mismo tipo.
 
 **Regla**: Un commit por funcionalidad completa o por grupos de tipos de archivos, no por cada archivo individual (solo archivos individuales en caso de solo hacer un cambio a un solo archivo de una carpeta)
 ```bash
