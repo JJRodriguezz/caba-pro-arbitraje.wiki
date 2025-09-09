@@ -28,6 +28,11 @@ A continuación, puedes explorar la documentación completa:
 - ⚙️ [**Reglas de Programación**](https://github.com/JJRodriguezz/caba-pro-arbitraje/wiki/Reglas-de-programaci%C3%B3n)  
   _Estructura de controladores, servicios, repositorios y mejores prácticas._  
 
+- 🌟 [**Funcionalidades Interesantes**](https://github.com/JJRodriguezz/caba-pro-arbitraje/wiki/Funcionalidades-Interesantes)  
+  _Descripción de las 4 funcionalidades adicionales que se implementarán en el sistema._  
+
+- 🖼️ [**Pantallazos**](https://github.com/JJRodriguezz/caba-pro-arbitraje/wiki/Pantallazos)  
+  _Capturas de las principales vistas de la aplicación: login, dashboard y administración._  
 
 ---
 
