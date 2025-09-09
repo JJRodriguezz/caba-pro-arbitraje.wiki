@@ -9,9 +9,9 @@ Este espacio está diseñado para documentar cada paso del desarrollo, desde la 
 
 | Rol                     | Integrantes                  |
 |-------------------------|---------------------------------|
-| 🧑‍💻 Arquitecto del Proyecto  | Juan José Rodriguez                |
-| 👨‍💻 Desarrollador    | Diego Andrés Gonzalez   |
-| 👩‍💻 Desarrollador   | Isabella Idarraga    |
+| 🧑‍💻 Arquitecto del Proyecto  | Juan José Rodriguez Restrepo               |
+| 👨‍💻 Desarrollador    | Diego Andrés Gonzalez Graciano  |
+| 👩‍💻 Desarrollador   | Isabella Idarraga Botero    |
 
 ---
 
