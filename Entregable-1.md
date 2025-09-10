@@ -92,6 +92,7 @@ Muestra el sistema **CABA Pro** como una única caja central con sus actores pri
 
 ---
 
+
 ### 🔹 Nivel 2: Diagrama de Contenedores  
 Representa la arquitectura a alto nivel:   
 
@@ -114,7 +115,7 @@ Describe los principales componentes de la aplicación:
 Muestra las entidades clave y sus relaciones:  
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a76c4a63-8169-40fc-91f6-db3a06fb01ea" alt="Diagrama de Clases" width="600"/>
+  <img src="https://github.com/user-attachments/assets/41df6030-9828-4496-a5a4-dd92530a9939" alt="Diagrama de clases" width="900"/>
 </p>
 
 ---
