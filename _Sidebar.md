@@ -6,3 +6,4 @@
 - ⚙️ [Reglas de Programación](Reglas-de-programación)
 - 🌟 [Funcionalidades Interesantes](Funcionalidades-Interesantes)
 - 🖼️ [Pantallazos](Pantallazos)
+- 🖼️ [Diagramas Finales](Diagramas)
