@@ -51,8 +51,8 @@ CABA Pro tiene como objetivo **automatizar y centralizar** la gestión de árbit
 
 | Entregable        | Estado       | Descripción                                   |
 |-------------------|--------------|-----------------------------------------------|
-| 🏗️ Entregable 1    | ⏳ En progreso | Arquitectura MVC, diagramas C4, reglas básicas |
-| ☁️ Entregable 2    | ⏳ Pendiente  | Despliegue en AWS y funcionalidades avanzadas  |
+| 🏗️ Entregable 1    | ⏳ Hecho | Arquitectura MVC, diagramas C4, reglas básicas |
+| ☁️ Entregable 2    | ⏳ Hecho | Despliegue en AWS y funcionalidades avanzadas  |
 
 ---
 
